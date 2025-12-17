@@ -471,5 +471,5 @@ npm run test
 ---
 
 **Made with ❤️ for the AI Community**
-
+**Contributors-Hardik Sirohia, Aditya Pratap Singh, Kunal Verma, Hemant Pathak, Laaksh Parikh.
 *StreamSightAI - Bringing Intelligence to Visual Content*
